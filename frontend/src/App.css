@@ -1,0 +1,306 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f7fb;
+  color: #2d3436;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+.dashboard {
+  display: flex;
+  height: 100vh;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+.sidebar {
+  width: 240px;
+  background: #001f3f;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  margin-bottom: 40px;
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  margin-bottom: 20px;
+  font-size: 15px;
+  opacity: 0.9;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  opacity: 1;
+  transform: translateX(5px);
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+.main-content {
+  flex: 1;
+  padding: 30px 40px;
+  overflow-y: auto;
+}
+
+/* =========================
+   TOP HEADER
+========================= */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.topbar h1 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.logout-btn {
+  background: #ff6b6b;
+  border: none;
+  padding: 8px 16px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #e55050;
+}
+
+/* =========================
+   STATS CARDS
+========================= */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background: #f3f4f6;
+  padding: 30px;
+  border-radius: 16px;
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: 0.3s ease;
+
+  /* Navy blue lining */
+  border: 1.5px solid #0f172a;
+
+  /* Soft navy shadow */
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.15);
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(15, 23, 42, 0.25);
+}
+
+.stat-card h3 {
+  margin: 0;
+  font-size: 14px;
+  color: #636e72;
+}
+
+.stat-card p {
+  font-size: 28px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* =========================
+   SECTION CARDS
+========================= */
+.section {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.section h2 {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+/* =========================
+   FORM ELEMENTS
+========================= */
+select, input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #dcdde1;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+button {
+  background: #2a5298;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1e3c72;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+li {
+  padding: 8px 0;
+  border-bottom: 1px solid #f1f2f6;
+}
+/* =========================
+   LOGIN PAGE
+========================= */
+
+.login-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+.login-card {
+  background: white;
+  padding: 40px 35px;
+  width: 350px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.login-card h2 {
+  margin-bottom: 25px;
+}
+
+.login-card input {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.login-card button {
+  width: 100%;
+}
+/* =========================
+   FIXED MODERN LIST STYLING
+========================= */
+
+.book-item,
+.issued-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  margin-bottom: 12px;
+  background: #f8f9fc;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.book-item:hover,
+.issued-item:hover {
+  background: #eef2ff;
+  transform: translateX(4px);
+}
+
+/* LEFT SIDE CONTENT STACKED */
+.book-info,
+.issued-info {
+  display: flex;
+  flex-direction: column;   /* THIS pushes text to next line */
+}
+
+.book-info strong,
+.issued-info strong {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.book-meta,
+.issued-info span {
+  font-size: 13px;
+  color: #636e72;
+}
+
+/* RIGHT SIDE AVAILABILITY */
+.book-item > span {
+  font-weight: 500;
+}
+
+/* RETURN BUTTON RIGHT ALIGN */
+.return-btn {
+  margin-left: auto;  /* pushes it fully right */
+  background: #ff7675;
+  padding: 8px 14px;
+  font-size: 13px;
+}
+
+.return-btn:hover {
+  background: #d63031;
+}
+/* =========================
+   OVERDUE RED DOT
+========================= */
+
+.issued-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.overdue-dot {
+  width: 10px;
+  height: 10px;
+  background-color: red;
+  border-radius: 50%;
+  display: inline-block;
+}
+/* =========================
+   DELETE BUTTON
+========================= */
+
+.delete-btn {
+  background: #636e72;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.delete-btn:hover {
+  background: #2d3436;
+}
